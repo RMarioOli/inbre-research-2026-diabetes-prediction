@@ -130,3 +130,8 @@ Department of Mathematics
 Winthrop University
 
 2026
+
+---
+
+## Acknowledgements
+This project is supported by an Institutional Development Award (IDeA) from the National Institute of General Medical Sciences (P20GM103499) from the National Institutes of Health. We would like to thank the South Carolina INBRE Program, and the Winthrop University Summer Undergraduate Research Experience Program, and the Winthrop Department of Mathematics for both the support and funding of this project.
