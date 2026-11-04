@@ -142,10 +142,10 @@ This project is supported by an Institutional Development Award (IDeA) from the 
 ## References
 
 [1] Changsheng Zhu, Christian U. Idemudia, and Wenfang Feng. Improved logistic regression model for diabetes prediction by integrating pca and
-k-means techniques. Informatics in Medicine Unlocked, 17:100179, 2019.
-[2] Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani. An Introduction to Statistical Learning: with Applications in R. Springer, 2013.
-[3] Dheeru Dua and Casey Graff. UCI Machine Learning Repository. https://archive.ics.uci.edu, 2019. Pima Indians Diabetes Dataset.
+k-means techniques. Informatics in Medicine Unlocked, 17:100179, 2019.          
+[2] Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani. An Introduction to Statistical Learning: with Applications in R. Springer, 2013.          
+[3] Dheeru Dua and Casey Graff. UCI Machine Learning Repository. https://archive.ics.uci.edu, 2019. Pima Indians Diabetes Dataset.            
 [4] Seyda Demirel Tatli, Kursat Aytekin, and Melih Agraz. Enhanced diabetes prediction using novel additive-multiplicative neural networks: A
-comprehensive machine learning analysis of the pima indians dataset. medRxiv, 2025.
+comprehensive machine learning analysis of the pima indians dataset. medRxiv, 2025.             
 [5] Mustafa Kadhm, Ikhlas Ghindawi, and Doaa N. Mhawi. An accurate diabetes prediction system based on k-means clustering and proposed
-classification approach. International Journal of Applied Engineering Research, 13:4038–4041, 03 2018.
+classification approach. International Journal of Applied Engineering Research, 13:4038–4041, 03 2018.          
